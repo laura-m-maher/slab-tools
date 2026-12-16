@@ -1,0 +1,7 @@
+# local ignores - laura-m-maher
+tmp/
+build/
+.env.*.local
+*.bak
+node_modules/
+dist/
